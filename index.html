@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c0f12" />
+  <meta name="description" content="Grover Clinic by Dr. Aanchal Grover — Dental clinic in Tilhari, Jabalpur offering accurate diagnosis, gentle extractions, and calm patient-first care." />
+  <meta property="og:title" content="Grover Clinic — Dr. Aanchal Grover Dental | Tilhari, Jabalpur" />
+  <meta property="og:description" content="4.4★ rated dental clinic on Mandla – Jabalpur Rd, Tilhari. Book directly on WhatsApp." />
+  <meta property="og:image" content="assets/gallery/clinic-1.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Grover Clinic — Dr. Aanchal Grover Dental | Tilhari, Jabalpur</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Grover Clinic — Dr. Aanchal Grover",
+    "image": "assets/gallery/clinic-1.jpg",
+    "telephone": "+91-91712-51532",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 1, Shubham Residency, Mandla - Jabalpur Rd, Tilhari",
+      "addressLocality": "Jabalpur",
+      "addressRegion": "MP",
+      "postalCode": "482021",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 23.1146175, "longitude": 79.9747137 },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "22" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <p class="preloader-eyebrow">Preparing Experience</p>
+      <div class="preloader-track">
+        <div id="preloader-fill" class="preloader-fill"></div>
+      </div>
+      <p id="preloader-percent" class="preloader-percent">0%</p>
+    </div>
+  </div>
+
+  <!-- Minimal Fixed Header -->
+  <header class="site-header">
+    <a href="#stage-tour" class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M22 18c-5.5 0-9 4.2-9 10.5 0 6.8 3.2 17.5 7 17.5 2.4 0 3.6-4.8 5.2-9.2.9-2.4 2.5-3.8 6.8-3.8s5.9 1.4 6.8 3.8C40.4 41.2 41.6 46 44 46c3.8 0 7-10.7 7-17.5C51 22.2 47.5 18 42 18c-3.8 0-6.4 1.8-10 1.8S25.8 18 22 18z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-name">Grover Clinic</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Page navigation">
+      <a href="index.html" class="is-current">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Advanced Services</a>
+      <a href="smile-stories.html">Smile Stories</a>
+      <a href="dental-tourism.html">Dental Tourism</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    <div class="header-tools">
+      <span id="clinic-status-pill" class="status-pill"><span class="status-dot"></span><span id="clinic-status-text">Open Now</span></span>
+      <button type="button" id="theme-toggle" class="tool-pill" title="Switch Light / Dark theme">Light</button>
+      <div class="scroll-meta">
+        <span id="chapter-indicator" class="chapter-indicator">01 · Interior Entrance</span>
+        <span id="meta-sep" class="meta-sep" aria-hidden="true">/</span>
+        <span id="frame-indicator" class="frame-indicator">001 / 720</span>
+      </div>
+    </div>
+
+    <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+
+    <div class="progress-track" aria-hidden="true">
+      <div id="progress-bar" class="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Scroll Chapter Quick-Jump Dots & Auto-Tour -->
+  <div id="chapter-dots" class="chapter-dots" aria-label="Tour chapters">
+    <button type="button" class="chapter-dot" data-target="stage-tour" data-ratio="0" title="01 · Interior Entrance"></button>
+    <button type="button" class="chapter-dot" data-target="stage-tour" data-ratio="0.28" title="02 · Personal Welcome"></button>
+    <button type="button" class="chapter-dot" data-target="stage-tour" data-ratio="0.54" title="03 · Treatment Suite"></button>
+    <button type="button" class="chapter-dot" data-target="stage-tour" data-ratio="0.78" title="04 · Confident Smiles"></button>
+  </div>
+  <button type="button" id="autotour-btn" class="autotour-btn" aria-label="Toggle automatic clinic tour">▶ Auto Tour</button>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
+    <a href="index.html" class="is-current">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="services.html">Advanced Services</a>
+    <a href="smile-stories.html">Smile Stories</a>
+    <a href="dental-tourism.html">Dental Tourism</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+
+  <main id="experience">
+    <!-- Continuous Stage: Ezgif 1 (Entrance) + 2 (Doctor Welcoming) + 3 (Treatment Suite) + 4 (Patient Smiling) -->
+    <section
+      id="stage-tour"
+      class="scroll-stage scroll-stage--continuous"
+      data-sources='[
+        {"dir":"frames/entrance","count":240,"label":"01 · Interior Entrance"},
+        {"dir":"frames/doctor-welcoming","count":240,"label":"02 · Personal Welcome"},
+        {"dir":"frames/treatment-suite","count":240,"label":"03 · Treatment Suite"},
+        {"dir":"frames/patient-smiling","count":240,"label":"04 · Confident Smiles"}
+      ]'
+      aria-label="Continuous clinic tour from entrance to patient smile"
+    >
+      <div class="sticky-viewport">
+        <canvas class="stage-canvas"></canvas>
+        <div class="vignette" aria-hidden="true"></div>
+
+        <div class="overlays">
+          <article class="beat beat-center" data-start="0" data-end="0.14">
+            <p class="eyebrow">01 — Interior Entrance</p>
+            <h1>A calm welcome,<br />designed around you.</h1>
+            <div class="scroll-cue">
+              <span>Scroll to enter</span>
+              <span class="scroll-line" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="beat beat-bottom-left" data-start="0.14" data-end="0.28">
+            <p class="eyebrow">Arrival</p>
+            <h2>Warm light &amp; natural textures</h2>
+            <p class="beat-copy">
+              Soft architectural lines and an uncluttered threshold set a serene tone from your very first step inside.
+            </p>
+          </article>
+
+          <article class="beat beat-bottom-right" data-start="0.28" data-end="0.44">
+            <p class="eyebrow">02 — Personal Welcome</p>
+            <h2>Unhurried attention,<br />from hello.</h2>
+            <p class="beat-copy">
+              You are greeted by name and welcomed directly into a conversation—never rushed through a waiting room.
+            </p>
+          </article>
+
+          <article class="beat beat-bottom-left" data-start="0.44" data-end="0.58">
+            <p class="eyebrow">Trust &amp; Clarity</p>
+            <h2>Listening before treating</h2>
+            <p class="beat-copy">
+              Every consultation begins with understanding your comfort, questions, and long-term goals.
+            </p>
+          </article>
+
+          <article class="beat beat-bottom-right" data-start="0.58" data-end="0.74">
+            <p class="eyebrow">03 — Treatment Suite</p>
+            <h2>Precision meets<br />quiet serenity.</h2>
+            <p class="beat-copy">
+              A bright, calm clinical suite designed to keep advanced dental technology unobtrusive and reassuring.
+            </p>
+          </article>
+
+          <article class="beat beat-bottom-left" data-start="0.74" data-end="0.89">
+            <p class="eyebrow">04 — Confident Smiles</p>
+            <h2>Leaving lighter<br />than you arrived.</h2>
+            <p class="beat-copy">
+              Gentle care and clear communication turn routine dental visits into moments of genuine confidence.
+            </p>
+          </article>
+
+          <article class="beat beat-center" data-start="0.89" data-end="1">
+            <p class="eyebrow">Grover Clinic · Tilhari, Jabalpur</p>
+            <h2>Modern dentistry,<br />rooted in comfort.</h2>
+            <div class="beat-actions">
+              <a href="#overview" class="replay-btn">Explore clinic details ↓</a>
+              <a href="#stage-tour" id="replay-btn" class="replay-btn replay-btn--ghost">Replay tour ↑</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Overview & About -->
+    <section id="overview" class="info-section" data-section-label="Overview">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">01 — Clinic Overview</p>
+          <h2 class="section-title">Grover Clinic</h2>
+        </div>
+
+        <div class="overview-grid reveal">
+          <div class="overview-lead card">
+            <div class="rating-pill">
+              <span class="rating-score">4.4</span>
+              <span class="rating-stars" aria-label="4.4 out of 5 stars">★★★★☆</span>
+              <span class="rating-count">22 Google reviews</span>
+            </div>
+            <h3>Dr. Aanchal Grover — Dental Clinic</h3>
+            <p class="body-copy">
+              Located on Mandla – Jabalpur Road in Tilhari, Grover Clinic combines accurate diagnosis with a calm, hygienic environment and unhurried patient care—from routine consultations to gentle wisdom tooth extractions.
+            </p>
+            <div class="tag-row">
+              <span class="chip">Accurate diagnosis (2)</span>
+              <span class="chip">Intelligent doctor (3)</span>
+              <span class="chip">Tooth extraction (3)</span>
+              <span class="chip">Calm environment (2)</span>
+            </div>
+          </div>
+
+          <div class="overview-facts">
+            <div class="fact-card card">
+              <span class="fact-label">Care Approach</span>
+              <h4>Clean, calm &amp; professional</h4>
+              <p>Patients are listened to attentively without feeling rushed, with every step clearly explained.</p>
+            </div>
+            <div class="fact-card card">
+              <span class="fact-label">Specialties Highlighted</span>
+              <h4>Tooth &amp; wisdom tooth extraction</h4>
+              <p>Quick, accurate clinical work paired with attentive staff and smooth patient management.</p>
+            </div>
+            <div class="fact-card card">
+              <span class="fact-label">Quick Contact</span>
+              <h4><a href="tel:09171251532" class="inline-link">091712 51532</a></h4>
+              <p>Shop No. 1, Shubham Residency, Mandla - Jabalpur Rd, Tilhari, MP 482021</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor Profile Card -->
+        <div class="doctor-card card reveal">
+          <div>
+            <span class="fact-label">Lead Dentist</span>
+            <h3 style="margin:0;font-family:var(--font-serif);font-size:1.9rem;font-weight:500;">Dr. Aanchal Grover</h3>
+            <p class="doctor-creds">B.D.S. · Reg. No. A-2604</p>
+            <p class="body-copy">
+              Known by patients for calm, attentive consultations and accurate clinical work—taking the time to answer every question so dental visits feel relaxed and transparent.
+            </p>
+          </div>
+          <div class="doctor-meta-grid">
+            <div class="mini-stat"><strong>Mon – Sat</strong><span>10:00 AM – 8:00 PM</span></div>
+            <div class="mini-stat"><strong>4.4 ★ Rating</strong><span>22 Verified Reviews</span></div>
+            <div class="mini-stat"><strong>Tilhari, Jabalpur</strong><span>Mandla – Jabalpur Rd</span></div>
+            <div class="mini-stat"><strong>Direct WhatsApp</strong><span>091712 51532</span></div>
+          </div>
+        </div>
+
+        <!-- Sterilization & Hygiene Strip -->
+        <div class="hygiene-strip reveal">
+          <div class="fact-card card">
+            <span class="fact-label">01 · Sterilization</span>
+            <h4>Autoclave Protocol</h4>
+            <p>Instruments undergo multi-stage autoclave sterilization between every patient.</p>
+          </div>
+          <div class="fact-card card">
+            <span class="fact-label">02 · Hygiene</span>
+            <h4>Single-Use Kits</h4>
+            <p>Fresh disposable gloves, masks, and sealed consumables for each appointment.</p>
+          </div>
+          <div class="fact-card card">
+            <span class="fact-label">03 · Comfort</span>
+            <h4>Calm Clinical Suite</h4>
+            <p>Quiet, uncluttered treatment spaces designed to keep dental anxiety low.</p>
+          </div>
+        </div>
+
+        <!-- Symptom-to-Care Selector -->
+        <div class="card reveal" style="margin-top:24px;">
+          <span class="fact-label">Symptom-to-Care Guide</span>
+          <div class="care-tabs" role="tablist" aria-label="Common dental concerns">
+            <button type="button" class="care-tab is-active" data-care="toothache">Toothache</button>
+            <button type="button" class="care-tab" data-care="wisdom">Wisdom Tooth</button>
+            <button type="button" class="care-tab" data-care="sensitivity">Sensitivity</button>
+            <button type="button" class="care-tab" data-care="checkup">Routine Checkup</button>
+          </div>
+          <div class="care-panel">
+            <div>
+              <h3 id="care-title">Toothache or Swelling</h3>
+              <p id="care-desc">Prompt diagnostic checkup to pinpoint decay, infection, or cracked enamel—followed by gentle pain relief and restorative care.</p>
+            </div>
+            <a href="#book-appointment" id="care-book-btn" class="btn-primary" data-service="Root Canal & Restoration">Book for this →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Photos Gallery -->
+    <section id="photos" class="info-section info-section--alt" data-section-label="Photos">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">02 — Photos &amp; Spaces</p>
+          <h2 class="section-title">Inside the clinic</h2>
+          <p class="section-sub">A closer look at the entrance, consultation welcome, treatment suite, and patient experience.</p>
+        </div>
+
+        <div class="gallery-grid gallery-grid--featured reveal">
+          <figure class="gallery-item gallery-item--featured" tabindex="0" role="button" aria-label="View Grover Clinic exterior photo" data-caption="Grover Clinic — Exterior storefront at Shubham Residency, Mandla - Jabalpur Rd, Tilhari">
+            <img src="assets/gallery/clinic-1.jpg" alt="Grover Clinic exterior storefront in Tilhari, Jabalpur" loading="eager" />
+            <figcaption>Grover Clinic Exterior · Tilhari, Jabalpur</figcaption>
+          </figure>
+        </div>
+        <div style="margin-top:16px;">
+          <a
+            href="https://www.google.com/maps/place/Grover+clinic,+mandla+road,+tilhari,+jabalpur/@23.1146896,79.9748554,3a,75y,90t/data=!3m7!1e1!3m5!1sCIHM0ogKEICAgICatOOheg!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wjnk9wDzvsZhQgEOAQHPsMCTy0eMJv7d8RaWTkA-S56GjFCc4PlqOOYrFrD6PdSq8IzdRtdiKyNY5U9AjwkpA19BtxNhwDpxU7AJdTvmea6JH2BLL7e-MwsagTQ7oGRRks3vnoe%3Dw190-h86-k-no!7i1156!8i521"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary"
+          >
+            Open 360° &amp; Google Maps Photos ↗
+          </a>
+        </div>
+
+        <!-- Before / After Clinic & Smile Comparison Slider -->
+        <div class="compare-wrap reveal">
+          <p class="fact-label" style="margin-bottom:10px;">Interactive Suite Preview · Drag Slider</p>
+          <div class="compare-box">
+            <img src="frames/treatment-suite/ezgif-frame-180.jpg" alt="Treatment suite interior view" loading="eager" />
+            <div id="compare-before" class="compare-before">
+              <img src="frames/entrance/ezgif-frame-060.jpg" alt="Clinic entrance interior view" loading="eager" />
+            </div>
+            <div id="compare-divider" class="compare-divider"><span class="compare-handle">⇄</span></div>
+            <span class="compare-badge compare-badge--left">Entrance</span>
+            <span class="compare-badge compare-badge--right">Treatment Suite</span>
+            <input id="compare-range" class="compare-range" type="range" min="5" max="95" value="50" aria-label="Compare entrance and treatment suite" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Patient Reviews -->
+    <section id="reviews" class="info-section" data-section-label="Reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">03 — Patient Reviews</p>
+          <h2 class="section-title">What patients say</h2>
+        </div>
+
+        <div class="reviews-layout">
+          <aside class="review-summary card">
+            <div class="summary-top">
+              <div class="summary-big">4.4</div>
+              <div>
+                <div class="rating-stars">★★★★☆</div>
+                <p class="summary-count">Based on 22 reviews</p>
+              </div>
+            </div>
+
+            <div class="rating-bars" aria-label="Rating distribution">
+              <div class="bar-row"><span>5</span><div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div></div>
+              <div class="bar-row"><span>4</span><div class="bar-track"><div class="bar-fill" style="width: 16%"></div></div></div>
+              <div class="bar-row"><span>3</span><div class="bar-track"><div class="bar-fill" style="width: 6%"></div></div></div>
+              <div class="bar-row"><span>2</span><div class="bar-track"><div class="bar-fill" style="width: 3%"></div></div></div>
+              <div class="bar-row"><span>1</span><div class="bar-track"><div class="bar-fill" style="width: 3%"></div></div></div>
+            </div>
+
+            <div class="summary-quotes">
+              <p>“Not just the doctor is good but the staff and facility is also nice.”</p>
+              <p>“Their service and management of patients are highly good.”</p>
+              <p>“Overall experience was good, treatment is good.”</p>
+            </div>
+            <a
+              href="https://www.google.com/maps/place/Grover+clinic,+mandla+road,+tilhari,+jabalpur/@23.1146175,79.9747137,17z"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary"
+              style="margin-top:18px;width:100%;"
+            >
+              Write a Google Review ↗
+            </a>
+          </aside>
+
+          <div>
+            <div class="review-filters" role="group" aria-label="Filter reviews by topic">
+              <button type="button" class="filter-pill is-active" data-filter="all">All (3)</button>
+              <button type="button" class="filter-pill" data-filter="extraction">Tooth Extraction</button>
+              <button type="button" class="filter-pill" data-filter="calm">Calm Environment</button>
+              <button type="button" class="filter-pill" data-filter="diagnosis">Accurate Diagnosis</button>
+            </div>
+
+            <div class="reviews-list">
+              <article class="review-card card" data-tags="extraction calm">
+                <div class="review-meta">
+                  <div>
+                    <h3>Namita Chhabra</h3>
+                    <p class="reviewer-sub">2 reviews · a year ago</p>
+                  </div>
+                  <span class="review-stars">★★★★★</span>
+                </div>
+                <p class="review-body">
+                  “I recently visited Dr. Aanchal Grover for a tooth extraction procedure and from the moment I walked into the clinic the environment was clean, calm and professional.”
+                </p>
+              </article>
+
+              <article class="review-card card" data-tags="calm diagnosis">
+                <div class="review-meta">
+                  <div>
+                    <h3>Poonam Shrivastav</h3>
+                    <p class="reviewer-sub">2 reviews · 7 photos · 5 years ago</p>
+                  </div>
+                  <span class="review-stars">★★★★★</span>
+                </div>
+                <p class="review-body">
+                  “Dr. Grover is a great doctor who listens to the patient and takes care of him/her with great attention. Wonderful staff and doctors. The dentists take time to answer questions and I never feel rushed.”
+                </p>
+              </article>
+
+              <article class="review-card card" data-tags="extraction diagnosis">
+                <div class="review-meta">
+                  <div>
+                    <h3>Rahul Gupta</h3>
+                    <p class="reviewer-sub">Local Guide · 24 reviews · 8 photos · 4 years ago</p>
+                  </div>
+                  <span class="review-stars">★★★★★</span>
+                </div>
+                <p class="review-body">
+                  “Clinic is located in Tilhari, next to Datt Township / duplexes, on the opposite side of Omkar Interiors. I visited Dr. Aanchal Grover’s clinic for wisdom tooth extraction. She is very good with her work—quick and accurate.”
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Location, Directions & Contact -->
+    <section id="location" class="info-section info-section--alt" data-section-label="Location">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">04 — Visit &amp; Directions</p>
+          <h2 class="section-title">Find Grover Clinic</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-details card">
+            <div class="detail-block">
+              <span class="fact-label">Address</span>
+              <p class="detail-value">
+                Shop No. 1, Shubham Residency,<br />
+                Mandla - Jabalpur Rd, Tilhari,<br />
+                Madhya Pradesh 482021
+              </p>
+            </div>
+
+            <div class="detail-block">
+              <span class="fact-label">Landmark</span>
+              <p class="detail-value">Next to Datt Township / Duplexes, opposite Omkar Interiors</p>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-block">
+                <span class="fact-label">Phone</span>
+                <p class="detail-value"><a href="tel:09171251532" class="inline-link">091712 51532</a></p>
+              </div>
+              <div class="detail-block">
+                <span class="fact-label">Maps Plus Code</span>
+                <p class="detail-value">4X7F+RV Tilhari, Madhya Pradesh</p>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Grover+clinic+Shubham+residency+Mandla+Jabalpur+Rd+Tilhari+482021"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Get Directions ↗
+              </a>
+              <a href="tel:09171251532" class="btn-secondary">Call 091712 51532</a>
+              <button
+                type="button"
+                id="copy-address-btn"
+                class="btn-secondary"
+                data-copy="Shop No. 1, Shubham Residency, Mandla - Jabalpur Rd, Tilhari, Madhya Pradesh 482021 (4X7F+RV)"
+              >
+                Copy Address
+              </button>
+            </div>
+          </div>
+
+          <div class="map-frame card">
+            <iframe
+              title="Grover Clinic, Tilhari, Jabalpur on Google Maps"
+              src="https://maps.google.com/maps?q=Grover%20clinic%20Shubham%20residency%20Mandla%20Jabalpur%20Rd%20Tilhari%20482021&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Landmark & Parking Mini-Guide -->
+        <div class="arrival-strip reveal">
+          <div class="fact-card card">
+            <span class="fact-label">01 · Route</span>
+            <h4>Mandla – Jabalpur Road</h4>
+            <p>Easy highway access in Tilhari, Jabalpur (Plus Code: 4X7F+RV).</p>
+          </div>
+          <div class="fact-card card">
+            <span class="fact-label">02 · Landmark</span>
+            <h4>Opposite Omkar Interiors</h4>
+            <p>Located at Shop No. 1, Shubham Residency, right next to Datt Township duplexes.</p>
+          </div>
+          <div class="fact-card card">
+            <span class="fact-label">03 · Parking</span>
+            <h4>Front Storefront Access</h4>
+            <p>Convenient roadside two-wheeler and car parking right outside the clinic entrance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion & Post-Op Care Guides -->
+    <section id="faq" class="info-section" data-section-label="FAQ">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Common Questions</p>
+          <h2 class="section-title">Frequently asked</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Does wisdom tooth extraction hurt?</summary>
+            <p>Local anaesthesia keeps the area numb during the procedure, and Dr. Aanchal Grover is praised by patients for quick, gentle, and accurate extractions.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I book or confirm an appointment?</summary>
+            <p>Fill in the appointment form below or tap the green WhatsApp icon—your details go directly to Dr. Aanchal Grover’s WhatsApp at 091712 51532.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where exactly is Grover Clinic located in Tilhari?</summary>
+            <p>Shop No. 1, Shubham Residency, Mandla – Jabalpur Rd, Tilhari—next to Datt Township / duplexes and opposite Omkar Interiors.</p>
+          </details>
+        </div>
+
+        <div class="postop-grid reveal">
+          <article class="card postop-card">
+            <div>
+              <span class="fact-label">Aftercare Guide</span>
+              <h4>Wisdom Tooth &amp; Extraction Care</h4>
+              <p>Gauze, soft diet, ice pack, and 24-hour precautions checklist.</p>
+            </div>
+            <button type="button" class="btn-secondary postop-download" data-guide="extraction">Download Care Card ↓</button>
+          </article>
+          <article class="card postop-card">
+            <div>
+              <span class="fact-label">Aftercare Guide</span>
+              <h4>Root Canal Care</h4>
+              <p>Chewing precautions, temporary filling care, and comfort tips.</p>
+            </div>
+            <button type="button" class="btn-secondary postop-download" data-guide="rct">Download Care Card ↓</button>
+          </article>
+          <article class="card postop-card">
+            <div>
+              <span class="fact-label">Aftercare Guide</span>
+              <h4>Scaling &amp; Polishing Care</h4>
+              <p>Sensitivity tips, salt-water rinse, and 24-hour diet notes.</p>
+            </div>
+            <button type="button" class="btn-secondary postop-download" data-guide="scaling">Download Care Card ↓</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Book an Appointment (WhatsApp Direct) -->
+    <section id="book-appointment" class="info-section info-section--alt" data-section-label="Book Appointment">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">05 — Book an Appointment</p>
+          <h2 class="section-title">Schedule your visit</h2>
+          <p class="section-sub">
+            Complete all details below. Your appointment request will be sent directly to Dr. Aanchal Grover on WhatsApp.
+          </p>
+        </div>
+
+        <form id="appointment-form" class="appointment-form card reveal">
+          <div class="form-grid">
+            <div class="field">
+              <label for="appt-name">Full Name <span class="req">*</span></label>
+              <input id="appt-name" type="text" placeholder="Enter your full name" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="appt-phone">Phone Number <span class="req">*</span></label>
+              <input id="appt-phone" type="tel" pattern="[0-9+\-\s]{7,15}" title="Enter a valid phone number (7–15 digits)" placeholder="e.g. 9876543210" autocomplete="tel" required />
+            </div>
+
+            <div class="field">
+              <label for="appt-email">Email Address <span class="req">*</span></label>
+              <input id="appt-email" type="email" placeholder="you@example.com" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="appt-age">Age <span class="req">*</span></label>
+              <input id="appt-age" type="number" min="1" max="120" placeholder="Years" required />
+            </div>
+
+            <div class="field">
+              <label for="appt-service">Treatment / Service <span class="req">*</span></label>
+              <select id="appt-service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="Consultation & Checkup">Consultation &amp; Checkup</option>
+                <option value="Tooth / Wisdom Tooth Extraction">Tooth / Wisdom Tooth Extraction</option>
+                <option value="Root Canal & Restoration">Root Canal &amp; Restoration</option>
+                <option value="Scaling, Polishing & Cleaning">Scaling, Polishing &amp; Cleaning</option>
+                <option value="Cosmetic / Smile Enhancement">Cosmetic / Smile Enhancement</option>
+                <option value="Other Dental Concern">Other Dental Concern</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="appt-date">Preferred Date <span class="req">*</span></label>
+              <input id="appt-date" type="date" required />
+            </div>
+
+            <div class="field field--full">
+              <label>Preferred Time Slot <span class="req">*</span></label>
+              <input id="appt-time" type="hidden" required />
+              <div class="slot-grid" role="group" aria-label="Preferred time slots">
+                <button type="button" class="slot-pill" data-slot="10:30 AM">10:30 AM</button>
+                <button type="button" class="slot-pill" data-slot="12:00 PM">12:00 PM</button>
+                <button type="button" class="slot-pill" data-slot="01:30 PM">01:30 PM</button>
+                <button type="button" class="slot-pill" data-slot="04:30 PM">04:30 PM</button>
+                <button type="button" class="slot-pill" data-slot="06:00 PM">06:00 PM</button>
+                <button type="button" class="slot-pill" data-slot="07:15 PM">07:15 PM</button>
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label for="appt-notes">Symptoms / Reason for Visit <span class="req">*</span></label>
+              <textarea
+                id="appt-notes"
+                rows="3"
+                placeholder="Briefly describe your dental concern or any questions..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="appointment-actions">
+            <button type="submit" class="btn-primary btn-whatsapp-submit">
+              Send Appointment on WhatsApp ↗
+            </button>
+            <a href="tel:09171251532" class="urgent-pill">Urgent Toothache? Call 091712 51532</a>
+            <p id="appt-status" class="appt-status" aria-live="polite"></p>
+          </div>
+
+          <div id="appt-confirm" class="appt-confirm card" hidden>
+            <h3>Appointment Request Ready</h3>
+            <p id="appt-confirm-text"></p>
+            <button type="button" id="appt-print-btn" class="btn-secondary">Print / Save Confirmation</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Grover Clinic · Dr. Aanchal Grover</p>
+        <p class="footer-sub">Shop No. 1, Shubham Residency, Mandla - Jabalpur Rd, Tilhari, MP 482021</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#stage-tour">Tour</a>
+        <a href="#overview">Overview</a>
+        <a href="#photos">Photos</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location">Location</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Photo Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Floating Quick-Action Icons: Phone, Maps, WhatsApp, Chatbot -->
+  <div class="fab-dock" aria-label="Quick clinic actions">
+    <a
+      href="tel:09171251532"
+      class="fab-btn"
+      title="Call 091712 51532"
+      aria-label="Call Grover Clinic at 091712 51532"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </a>
+
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=Grover+clinic+Shubham+residency+Mandla+Jabalpur+Rd+Tilhari+482021"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fab-btn"
+      title="Directions on Google Maps"
+      aria-label="Open Grover Clinic in Google Maps"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+    </a>
+
+    <button
+      type="button"
+      id="wa-toggle"
+      class="fab-btn fab-btn--whatsapp"
+      title="Message on WhatsApp"
+      aria-label="Open WhatsApp message box for Dr. Aanchal Grover"
+      aria-expanded="false"
+      aria-controls="wa-panel"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2a9.9 9.9 0 0 0-8.52 14.95L2 22l5.2-1.36A9.92 9.92 0 1 0 12.04 2zm0 18.08a8.17 8.17 0 0 1-4.17-1.14l-.3-.18-3.09.81.82-3.01-.2-.31a8.18 8.18 0 1 1 7 3.83zm4.49-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.74 2.65 4.21 3.72.59.25 1.05.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.1-.23-.16-.48-.29z"/>
+      </svg>
+    </button>
+
+    <button
+      type="button"
+      id="chatbot-toggle"
+      class="fab-btn fab-btn--chat"
+      title="Clinic Assistant"
+      aria-label="Open Grover Clinic assistant"
+      aria-expanded="false"
+      aria-controls="chatbot-panel"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- WhatsApp Direct Chat Panel -->
+  <aside id="wa-panel" class="chatbot-panel wa-panel" aria-hidden="true" aria-label="Send WhatsApp message to Dr. Aanchal Grover">
+    <div class="chatbot-header wa-header">
+      <div class="wa-header-info">
+        <span class="wa-online-dot" aria-hidden="true"></span>
+        <div>
+          <p class="chatbot-title">Dr. Aanchal Grover</p>
+          <p class="chatbot-status wa-status">Grover Clinic · WhatsApp Direct</p>
+        </div>
+      </div>
+      <button type="button" id="wa-close" class="chatbot-close" aria-label="Close WhatsApp chat">✕</button>
+    </div>
+
+    <div id="wa-messages" class="chatbot-messages wa-messages">
+      <div class="chat-msg chat-msg--bot">
+        Hi! Share your phone number and message below — it will be sent directly to Dr. Aanchal Grover on WhatsApp.
+      </div>
+    </div>
+
+    <div class="chatbot-quick">
+      <button type="button" class="quick-chip wa-quick" data-msg="I would like to book a dental appointment.">Book appointment</button>
+      <button type="button" class="quick-chip wa-quick" data-msg="I have an enquiry about tooth extraction.">Tooth extraction</button>
+      <button type="button" class="quick-chip wa-quick" data-msg="Please share today's clinic timings.">Clinic timings</button>
+    </div>
+
+    <form id="wa-form" class="wa-form">
+      <div class="wa-input-row">
+        <input
+          id="wa-name"
+          type="text"
+          placeholder="Your name"
+          autocomplete="name"
+          aria-label="Your name"
+        />
+        <input
+          id="wa-phone"
+          type="tel"
+          placeholder="Your phone no. *"
+          autocomplete="tel"
+          required
+          aria-label="Your phone number"
+        />
+      </div>
+      <div class="wa-send-row">
+        <input
+          id="wa-text"
+          type="text"
+          placeholder="Type your message..."
+          required
+          autocomplete="off"
+          aria-label="Message for Dr. Aanchal Grover"
+        />
+        <button type="submit" class="wa-submit" aria-label="Send directly on WhatsApp">Send ↗</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Chatbot Panel -->
+  <aside id="chatbot-panel" class="chatbot-panel" aria-hidden="true" aria-label="Grover Clinic Assistant">
+    <div class="chatbot-header">
+      <div>
+        <p class="chatbot-title">Grover Clinic Assistant</p>
+        <p class="chatbot-status">Dr. Aanchal Grover · Tilhari</p>
+      </div>
+      <button type="button" id="chatbot-close" class="chatbot-close" aria-label="Close assistant">✕</button>
+    </div>
+
+    <div id="chatbot-messages" class="chatbot-messages">
+      <div class="chat-msg chat-msg--bot">
+        Hello! Ask me about Grover Clinic’s address, phone number, directions, or treatments.
+      </div>
+    </div>
+
+    <div class="chatbot-quick">
+      <button type="button" class="quick-chip" data-q="address">Address</button>
+      <button type="button" class="quick-chip" data-q="phone">Phone</button>
+      <button type="button" class="quick-chip" data-q="treatments">Treatments</button>
+      <button type="button" class="quick-chip" data-q="reviews">Reviews</button>
+    </div>
+
+    <form id="chatbot-form" class="chatbot-form">
+      <input
+        id="chatbot-input"
+        type="text"
+        placeholder="Ask a question..."
+        autocomplete="off"
+        aria-label="Ask Grover Clinic assistant"
+      />
+      <button type="submit" aria-label="Send message">Send</button>
+    </form>
+  </aside>
+
+  <!-- Sticky Mobile Bottom Action Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="tel:09171251532" class="mobile-bar-btn">Call</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Grover+clinic+Shubham+residency+Mandla+Jabalpur+Rd+Tilhari+482021" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Maps</a>
+    <button type="button" id="mobile-wa-btn" class="mobile-bar-btn mobile-bar-btn--wa">WhatsApp</button>
+    <button type="button" id="mobile-chat-btn" class="mobile-bar-btn">Help</button>
+    <a href="#book-appointment" class="mobile-bar-btn mobile-bar-btn--book">Book</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

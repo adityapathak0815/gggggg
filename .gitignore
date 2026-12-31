@@ -1,0 +1,4 @@
+# Ignore redundant source zip archives (extracted frames are committed)
+*.zip
+.DS_Store
+Thumbs.db

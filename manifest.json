@@ -1,0 +1,17 @@
+{
+  "name": "Grover Clinic — Dr. Aanchal Grover Dental",
+  "short_name": "Grover Clinic",
+  "description": "Dental clinic in Tilhari, Jabalpur by Dr. Aanchal Grover. Book directly on WhatsApp.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0c0f12",
+  "theme_color": "#0c0f12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
