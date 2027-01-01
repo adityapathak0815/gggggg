@@ -615,12 +615,16 @@
     statusText.textContent = clinicIsOpen ? "Open Now · Till 8 PM" : "Closed · Opens 10 AM";
   }
 
-  // Light / Dark Theme Toggle
+  // Light / Dark Theme Toggle (Default: Light)
   const themeToggle = document.getElementById("theme-toggle");
   const savedTheme = localStorage.getItem("gc-theme");
-  if (savedTheme === "light") {
+  const initialTheme = savedTheme === "dark" ? "dark" : "light";
+  if (initialTheme === "light") {
     document.documentElement.setAttribute("data-theme", "light");
     if (themeToggle) themeToggle.textContent = "Dark";
+  } else {
+    document.documentElement.removeAttribute("data-theme");
+    if (themeToggle) themeToggle.textContent = "Light";
   }
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
@@ -720,6 +724,62 @@
       navigator.serviceWorker.register("sw.js").catch(() => {});
     });
   }
+
+  // Searchable, Categorized FAQ Accordion (single open item at a time)
+  const faqItems = Array.from(document.querySelectorAll("#faq-accordion .faq-item"));
+  const faqSearch = document.getElementById("faq-search");
+  const faqCats = Array.from(document.querySelectorAll(".faq-cat"));
+  const faqEmpty = document.getElementById("faq-empty");
+  let activeFaqCat = "all";
+
+  function setFaqOpen(targetItem, open) {
+    const trigger = targetItem.querySelector(".faq-trigger");
+    const icon = targetItem.querySelector(".faq-icon");
+    targetItem.classList.toggle("is-open", open);
+    if (trigger) trigger.setAttribute("aria-expanded", String(open));
+    if (icon) icon.textContent = open ? "−" : "+";
+  }
+
+  faqItems.forEach((item) => {
+    const trigger = item.querySelector(".faq-trigger");
+    if (!trigger) return;
+    trigger.addEventListener("click", () => {
+      const willOpen = !item.classList.contains("is-open");
+      faqItems.forEach((other) => setFaqOpen(other, false));
+      setFaqOpen(item, willOpen);
+    });
+  });
+
+  function filterFaqs() {
+    const query = (faqSearch ? faqSearch.value : "").trim().toLowerCase();
+    let visibleCount = 0;
+
+    faqItems.forEach((item) => {
+      const cat = item.dataset.cat || "";
+      const text = item.textContent.toLowerCase();
+      const catMatch = activeFaqCat === "all" || cat === activeFaqCat;
+      const queryMatch = !query || text.includes(query);
+      const show = catMatch && queryMatch;
+      item.classList.toggle("is-filtered-out", !show);
+      if (show) visibleCount += 1;
+      else setFaqOpen(item, false);
+    });
+
+    if (faqEmpty) faqEmpty.hidden = visibleCount > 0;
+  }
+
+  if (faqSearch) {
+    faqSearch.addEventListener("input", filterFaqs);
+  }
+
+  faqCats.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      faqCats.forEach((b) => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      activeFaqCat = btn.dataset.cat || "all";
+      filterFaqs();
+    });
+  });
 
   // Scroll Chapter Quick-Jump Dots & Auto-Tour
   const chapterDotsWrap = document.getElementById("chapter-dots");

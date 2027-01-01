@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0c0f12" />
+  <meta name="theme-color" content="#f7f4ee" />
   <meta name="description" content="Grover Clinic by Dr. Aanchal Grover — Dental clinic in Tilhari, Jabalpur offering accurate diagnosis, gentle extractions, and calm patient-first care." />
   <meta property="og:title" content="Grover Clinic — Dr. Aanchal Grover Dental | Tilhari, Jabalpur" />
   <meta property="og:description" content="4.4★ rated dental clinic on Mandla – Jabalpur Rd, Tilhari. Book directly on WhatsApp." />
@@ -38,6 +38,7 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="cursor-fx.css" />
 </head>
 <body>
   <!-- Preloader -->
@@ -72,7 +73,7 @@
 
     <div class="header-tools">
       <span id="clinic-status-pill" class="status-pill"><span class="status-dot"></span><span id="clinic-status-text">Open Now</span></span>
-      <button type="button" id="theme-toggle" class="tool-pill" title="Switch Light / Dark theme">Light</button>
+      <button type="button" id="theme-toggle" class="tool-pill" title="Switch Light / Dark theme">Dark</button>
       <div class="scroll-meta">
         <span id="chapter-indicator" class="chapter-indicator">01 · Interior Entrance</span>
         <span id="meta-sep" class="meta-sep" aria-hidden="true">/</span>
@@ -515,26 +516,110 @@
       </div>
     </section>
 
-    <!-- FAQ Accordion & Post-Op Care Guides -->
+    <!-- Searchable & Categorized Treatment Guide & FAQ Accordion -->
     <section id="faq" class="info-section" data-section-label="FAQ">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-eyebrow">Common Questions</p>
-          <h2 class="section-title">Frequently asked</h2>
+          <p class="section-eyebrow">Treatment Guide &amp; FAQ</p>
+          <h2 class="section-title">Frequently asked questions</h2>
+          <p class="section-sub">Search or filter by topic for clear answers on painless care, visits, sterilization, charges, and emergencies.</p>
         </div>
-        <div class="faq-list reveal">
-          <details class="faq-item">
-            <summary>Does wisdom tooth extraction hurt?</summary>
-            <p>Local anaesthesia keeps the area numb during the procedure, and Dr. Aanchal Grover is praised by patients for quick, gentle, and accurate extractions.</p>
-          </details>
-          <details class="faq-item">
-            <summary>How do I book or confirm an appointment?</summary>
-            <p>Fill in the appointment form below or tap the green WhatsApp icon—your details go directly to Dr. Aanchal Grover’s WhatsApp at 091712 51532.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Where exactly is Grover Clinic located in Tilhari?</summary>
-            <p>Shop No. 1, Shubham Residency, Mandla – Jabalpur Rd, Tilhari—next to Datt Township / duplexes and opposite Omkar Interiors.</p>
-          </details>
+
+        <div class="faq-controls reveal">
+          <div class="faq-search-wrap">
+            <input
+              id="faq-search"
+              type="search"
+              placeholder="Search questions (e.g., pain, sterilization, visits, charges)..."
+              aria-label="Search frequently asked questions"
+            />
+          </div>
+          <div class="faq-cats" role="group" aria-label="Filter FAQ by category">
+            <button type="button" class="filter-pill faq-cat is-active" data-cat="all">All</button>
+            <button type="button" class="filter-pill faq-cat" data-cat="treatments">Treatments &amp; Pain</button>
+            <button type="button" class="filter-pill faq-cat" data-cat="visits">Visits &amp; Booking</button>
+            <button type="button" class="filter-pill faq-cat" data-cat="safety">Safety &amp; Hygiene</button>
+            <button type="button" class="filter-pill faq-cat" data-cat="charges">Charges &amp; Emergency</button>
+          </div>
+        </div>
+
+        <div id="faq-accordion" class="faq-list reveal">
+          <div class="faq-item is-open" data-cat="treatments">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What painless treatment options do you offer?</span>
+              <span class="faq-icon" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>We use gentle local anaesthesia and careful, unhurried technique so procedures like tooth and wisdom tooth extractions, fillings, and root canals stay comfortable and virtually pain-free.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item" data-cat="visits">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How many visits are usually required for treatment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>Routine checkups, scaling, simple fillings, and most tooth extractions are completed in a single visit. Root canals or crowns typically take 1–2 follow-up visits depending on the tooth's condition.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item" data-cat="safety">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What sterilization and safety protocols do you follow?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>Every reusable instrument goes through multi-stage autoclave sterilization between patients. We use fresh single-use gloves, masks, suction tips, and sealed consumables for every appointment.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item" data-cat="charges">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What are the consultation charges and treatment costs?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>We provide transparent cost estimates right after your clinical checkup before any procedure begins. For current consultation fees, call or message us directly on WhatsApp at 091712 51532.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item" data-cat="charges">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you handle urgent or emergency dental care?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>Yes—for severe toothache, swelling, broken teeth, or sudden discomfort, please call 091712 51532 immediately or send an urgent WhatsApp message so we can prioritize your visit.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item" data-cat="visits">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I book an appointment or find the clinic?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content"><div class="faq-content-inner">
+              <p>Use the Book an Appointment form below or tap the green WhatsApp icon to send your details directly to Dr. Aanchal Grover. We are located at Shop No. 1, Shubham Residency, Mandla – Jabalpur Rd, Tilhari, opposite Omkar Interiors.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <p id="faq-empty" class="faq-empty" hidden>No matching questions found. Try another keyword or ask us directly on WhatsApp.</p>
+
+        <div class="faq-cta card reveal">
+          <div>
+            <h3>Still have questions?</h3>
+            <p>Ask Dr. Aanchal Grover directly on WhatsApp for quick answers about treatments, timings, or urgent care.</p>
+          </div>
+          <a
+            href="https://wa.me/919171251532?text=Hello%20Dr.%20Aanchal%20Grover%2C%20I%20have%20a%20question%20about%20a%20dental%20treatment."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary btn-whatsapp-submit"
+          >
+            Ask on WhatsApp ↗
+          </a>
         </div>
 
         <div class="postop-grid reveal">
@@ -843,5 +928,6 @@
   </nav>
 
   <script src="app.js"></script>
+  <script src="cursor-fx.js"></script>
 </body>
 </html>

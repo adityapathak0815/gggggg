@@ -1,4 +1,4 @@
-const CACHE_NAME = "grover-clinic-v7";
+const CACHE_NAME = "grover-clinic-v11";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -9,7 +9,9 @@ const CORE_ASSETS = [
   "/contact.html",
   "/blog.html",
   "/styles.css",
+  "/cursor-fx.css",
   "/app.js",
+  "/cursor-fx.js",
   "/favicon.svg",
   "/manifest.json",
   "/assets/gallery/clinic-1.jpg"

@@ -1,0 +1,109 @@
+/* Medical-Grade Interactive Cursor Effects (Igloo-inspired) */
+/* Automatically disabled on touch devices and prefers-reduced-motion */
+
+.cursor-particles {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.cursor-halo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  border: 1px solid rgba(165, 243, 252, 0.42);
+  background: radial-gradient(circle at center, rgba(103, 213, 232, 0.12) 0%, rgba(223, 247, 255, 0.04) 65%, transparent 100%);
+  box-shadow:
+    0 0 22px rgba(56, 189, 204, 0.18),
+    inset 0 0 12px rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  will-change: transform, width, height, opacity;
+  transition:
+    width 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    background 0.28s ease,
+    box-shadow 0.28s ease,
+    opacity 0.25s ease;
+}
+
+.cursor-halo.is-visible {
+  opacity: 1;
+}
+
+.cursor-halo.is-hovering {
+  width: 62px;
+  height: 62px;
+  margin-left: -31px;
+  margin-top: -31px;
+  border-color: rgba(56, 189, 204, 0.78);
+  background: radial-gradient(circle at center, rgba(56, 189, 204, 0.22) 0%, rgba(165, 243, 252, 0.08) 60%, transparent 100%);
+  box-shadow:
+    0 0 34px rgba(34, 211, 238, 0.34),
+    inset 0 0 16px rgba(224, 242, 254, 0.18);
+}
+
+.cursor-halo.is-pressed {
+  transform-origin: center;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  margin-top: -2.5px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  background: #dff7ff;
+  box-shadow: 0 0 10px rgba(103, 213, 232, 0.85);
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.2s ease, transform 0.18s ease, background-color 0.2s ease;
+}
+
+.cursor-dot.is-visible {
+  opacity: 1;
+}
+
+.cursor-dot.is-hovering {
+  background: #67e8f9;
+}
+
+/* Smooth magnetic transition helper for hovered interactive items */
+.fx-magnetic {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+/* Subtle 3D hero parallax perspective */
+.sticky-viewport .overlays,
+.page-hero .container {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Strictly disable on touch/mobile & reduced motion */
+@media (pointer: coarse), (hover: none), (prefers-reduced-motion: reduce) {
+  .cursor-halo,
+  .cursor-dot,
+  .cursor-particles {
+    display: none !important;
+  }
+}
